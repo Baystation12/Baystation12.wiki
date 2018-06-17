@@ -25,8 +25,8 @@ The following conduct will result in a warning being logged against your account
 * Disobeying development team members' instructions to cease a line of discussion or move discussion elsewhere.
 * Any other conduct deemed unhealthy or unhelpful as discussed on a case-by-case basis among the development team.
 
-The following conduct is unacceptable and will result in up to three strikes, depending on severity:
-* Bigoted language of any kind.
+The following conduct is unacceptable and will result in up to three strikes, depending on severity as determined by the head developer:
+* Derogatory language based on race/ethnicity, sex/gender, sexuality, religion, disability, nationality
 * Personal or political attacks.
 * Public or private harassment.
 
@@ -34,15 +34,15 @@ The following conduct is unacceptable and will result in up to three strikes, de
 
 ## Developer Responsibilities
 
-Developers are responsible for clarifying the standards of acceptable behaviour and are expected to take appropriate and fair corrective action in response to any instances of unacceptable behaviour.
+The Head Developer is responsible for clarifying the standards of acceptable behaviour and is expected to take appropriate and fair corrective action in response to any instances of unacceptable behaviour. The Head Developer has the right to to ban temporarily or permanently any contributor for behaviours that they deem inappropriate, threatening, offensive, or harmful, in accordance with the rules established above.
 
-Developers have the right and responsibility to remove, edit, or reject comments, commits, code, wiki edits, issues, and other contributions that are not aligned to this Code of Conduct. The head developer has the right to to ban temporarily or permanently any contributor for other behaviours that they deem inappropriate, threatening, offensive, or harmful, in accordance with the rules established above.
+Developers have the right and responsibility to remove, edit, or reject comments, commits, code, wiki edits, issues, and other contributions that are not aligned to this Code of Conduct. 
 
 ## Enforcement
 
-Instances of abusive, harassing, or otherwise unacceptable behaviour may be reported by contacting the head developer on Discord (@sabiram). The head developer will review and investigate all complaints, and will respond in a way that they deem appropriate to the circumstances. The head developer is obligated to maintain confidentiality with regard to the reporter of an incident. Further details of specific enforcement policies may be posted separately.
+Instances of abusive, harassing, or otherwise unacceptable behaviour may be reported by contacting the Head Developer on Discord (@sabiram). The Head Developer will review and investigate all complaints, and will respond in a way that they deem appropriate to the circumstances. The Head Developer is obligated to maintain confidentiality with regard to the reporter of an incident. Further details of specific enforcement policies may be posted separately.
 
-Developers who do not follow or enforce the Code of Conduct in good faith may face temporary or permanent repercussions as determined by the head developer.
+Developers who do not follow or enforce the Code of Conduct in good faith may face temporary or permanent repercussions as determined by the Head Developer.
 
 ## Modifications
 
