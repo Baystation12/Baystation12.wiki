@@ -3,7 +3,9 @@
 # Code of Conduct
 In order to foster a more healthy, productive and friendly contributing environment, the following code is in effect.
 
-Accumulating three warnings will result in a repository ban. Appealing or fully serving a ban will remove the oldest warning, resulting in two.
+Accumulating three warnings will result in a repository ban. 
+* Fully serving a ban will remove the oldest warning, resulting in two. 
+    * If your ban is repealed upon a successful appeal, your most recent warning will be removed.
 * The first issued ban against your account will result in a **one week ban**, which cannot be appealed.
 * The second issued ban against your account will result in a **one month ban**, which may be repealed after two weeks.
 * The third issued ban against your account will result in a **permanent ban**, which may be appealed after two months.
