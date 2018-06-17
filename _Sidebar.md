@@ -4,7 +4,6 @@ Documentation regarding setting up and using Git.
 * [[Setting up Git for the command line]]
 * [[Setting up Git with Tortoise Git]]
 * [[Squashing]]
-* [[Automatic changelog generation]]
 
 ### Tools
 Documentation regarding tools external to DM and Git.
