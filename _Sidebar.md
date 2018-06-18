@@ -10,6 +10,9 @@ Documentation regarding tools external to DM and Git.
 * [[Setting up mapmerge 2]]
 * [[Automatic changelog generation]]
 
+### API Documentation
+* [[Timers]]
+
 ### Standards
 Standards and guidelines regarding commenting, contributor conduct and coding standards.
 * [Code of Conduct](../tree/dev/.github/CODE_OF_CONDUCT.md)
