@@ -12,5 +12,5 @@ Documentation regarding tools external to DM and Git.
 
 ### Standards
 Standards and guidelines regarding commenting and contributor conduct and coding standards.
-* _**Work in progress**_ [[Code of Conduct]]
+* _**Work in progress**_ [Code of Conduct](../tree/dev/.github/CODE_OF_CONDUCT.md)
 * _**Work in progress**_ [Code Standards](../tree/dev/.github/CONTRIBUTING.md)
