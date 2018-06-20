@@ -1,7 +1,5 @@
 _Note: This guide is likely only relevant for Windows. CLI commands will be in `code blocks.`_
 
-# Setting up and using Git via the command line
-
 1. Go to https://git-scm.com/download and download the relevant version.
 1. Create a GitHub account, if you've not done so already. It's helpful if your name there is similar to the one you use on Discord/IRC/the forum.
 1. Install Git, leaving everything at their defaults.
