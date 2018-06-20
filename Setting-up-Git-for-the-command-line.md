@@ -1,15 +1,5 @@
 _Note: This guide is likely only relevant for Windows. CLI commands will be in `code blocks.`_
 
-# Writing commit messages
-Commit messages should follow a few guidelines:
-
-* The first line is the commit subject line and:
-    * should be less than 50 characters
-    * should be imperative, as if you're telling the computer what to do (Add new uniforms, Remove Security, Make changes to jobs file)
-        * An easy way to tell if you're doing it right is to enter it into the following sentence: If merged, this commit will your subject line
-*  Every following line makes up the body of the commit message, and should be less than 72 characters long each. This is where you can (optionally) describe why you're making your changes, but you can always do this later on GitHub.
-
-
 # Setting up and using Git via the command line
 
 1. Go to https://git-scm.com/download and download the relevant version.
