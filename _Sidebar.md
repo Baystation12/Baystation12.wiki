@@ -5,6 +5,10 @@ Documentation regarding setting up and using Git.
 * [[Setting up Git with Tortoise Git]]
 * [[Squashing]]
 
+### GitHub
+Making heads or tails of specific GitHub pages, for the uninitiated
+* [[The Pull Request Page]]
+
 ### Tools
 Documentation regarding tools external to DM and Git.
 * [[Setting up mapmerge 2]]
