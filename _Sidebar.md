@@ -7,7 +7,7 @@ Documentation regarding setting up and using Git.
 
 ### GitHub
 Making heads or tails of specific GitHub pages, for the uninitiated
-* [[The Pull Request Page]]
+* [[Pull Request Page]]
 
 ### Tools
 Documentation regarding tools external to DM and Git.
