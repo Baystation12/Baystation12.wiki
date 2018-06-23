@@ -32,6 +32,7 @@ Now, let's take a look at the define. Mostly self-explanatory:
 * TEMPLATE_FLAG_CLEAR_CONTENTS will clear the area of any objects before it places it. Useful for things indoors, so you don't get any plants in your rebel base.
 * TEMPLATE_FLAG_NO_RUINS will prevent other templates from spawning over yours, and will try to prevent shuttles from landing on the ruin. You will likely want to select this. An alternative method for avoiding other ruins spawning over yours is to specify an area for everything in your template (other than the default area).
 
+
 Once you've created the define, you may want to create an area in the same file. This is especially true of indoor ruins or templates which don't want to use TEMPLATE_FLAG_NO_RUINS. The two vars you need are self-explanatory.
 
 _To save some trouble, you can use an icon_state from the base areas file - 'red', 'green', 'blue', 'yellow', etc._
@@ -40,6 +41,9 @@ _To save some trouble, you can use an icon_state from the base areas file - 'red
     name = "example ruin"
     icon_state = "red"
 ```
+
+### Do I need to use an area?
+For outdoors ruins, you usually will not need any areas. If you want air alarms, vents and APCS like on the ship, you will need areas mapped out like on the ship.
 
 ## Creating the template
 With the defines set up, it's time to create the template. Move back to your .dmm file and start creating your map. There are a few special atoms you'll need to make use of:
@@ -57,10 +61,12 @@ Now that your defines and map are both finished, you need to tell the exoplanet 
 
 ![](https://i.imgur.com/Kna5chK.png)
 
-Now compile, load up your map and test! You may need to load the game multiple times to get the planet type you need. _For testing purposes, you can set your cost to 0.1 to basically guarantee that it will spawn._
+Now compile, load up your map and test! You may need to load the game multiple times to get the planet type you need. _For testing purposes, you can set your cost to 0.1 to basically guarantee that it will spawn._ Once you're happy with the results, it's time to make Travis happy with the results, too. 
 
-Once you're happy with the results, it's time to make Travis happy with the results, too. You'll need to provide exemptions for any area you created, because it doesn't conform to the standards and rules established. This is unfortunately a rather fiddly process, but take a look at [this PR](https://github.com/Baystation12/Baystation12/pull/21890/files) for an example of what you might need to do. As a rule of thumb:
-* All areas need to be exempted from the area usage test, as they might not be spawned.
+You'll need to provide exemptions for any area you created, because they likely won't conform to the standards and rules established. This is unfortunately a rather fiddly process. 
+
+As a rule of thumb:
+* All areas need to be exempted from the area usage test, as they may not be spawned.
 * Areas should be exempted from the area coherency test if and only if the template is using the TEMPLATE_FLAG_ALLOW_DUPLICATES flag. This test makes sure that areas are connected, rather than in several disjoint pieces.
 * Areas with APCS, vents or scrubbers will need to **not** exempt themselves from those tests. Outdoor areas or ones without these objects (intentionally) will need to be exempted.
 
