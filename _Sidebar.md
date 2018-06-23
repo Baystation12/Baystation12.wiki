@@ -16,6 +16,7 @@ Documentation regarding tools external to DM and Git.
 
 ### API Documentation
 * [[Timers]]
+* [[Skills]]
 
 ### Content creation guides
 * [[Creating exoplanet ruins]]
