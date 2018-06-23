@@ -31,7 +31,8 @@ Some less used but still valid prefix tags are:
 * `wip` - For works in progress. You probably won't get away with using this one.
 
 Examples:
-```:cl: sabiram
+```
+:cl: sabiram
 rscadd: Added a new species of goat.
 tweak: Made all goats much stronger.
 maptweak: Goats now spawn on the station randomly.
