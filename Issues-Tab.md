@@ -1,4 +1,4 @@
-The Issues tab displays all of the submitted [[Issues]], or bug reports, in the repository. 
+The Issues tab displays all of the submitted [[Issues|Issues Page]], or bug reports, in the repository. 
 
 ![](https://i.imgur.com/75L8esx.png)
 1. The Search bar allows you to find Issues more easily.
