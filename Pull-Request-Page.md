@@ -1,11 +1,3 @@
-Hi there. You're on GitHub already, but this is assuming you don't really know where to go from here.
-
-This is where all the pull requests (_PR_, for short) live:
-https://github.com/Baystation12/Baystation12/pulls
-
-Click a link and you'll get to a page similar to this:
-https://github.com/Baystation12/Baystation12/pull/21455
-
 ![](https://i.imgur.com/Jabs40y.png)
 
 1. Title - this is a summarised description of what the PR will do if merged
