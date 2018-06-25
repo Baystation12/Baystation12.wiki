@@ -5,7 +5,7 @@ Documentation regarding setting up and using Git.
 * [[Squashing]]
 
 ### [[GitHub]]
-Making heads or tails of specific GitHub pages, for the uninitiated
+Making heads or tails of specific GitHub pages, for the uninitiated.
 * [[Code Tab]]
 * [[Issues Tab]]
     * [[Issue Page]]
