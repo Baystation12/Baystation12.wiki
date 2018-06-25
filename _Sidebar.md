@@ -1,6 +1,5 @@
-### Git
+### [[Git]]
 Documentation regarding setting up and using Git.
-* [[Git]]
 * [[Setting up Git for the command line]]
 * [[Setting up Git with Tortoise Git]]
 * [[Squashing]]
