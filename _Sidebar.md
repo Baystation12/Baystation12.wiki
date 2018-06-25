@@ -6,7 +6,12 @@ Documentation regarding setting up and using Git.
 
 ### [[GitHub]]
 Making heads or tails of specific GitHub pages, for the uninitiated
-* [[Pull Request Page]]
+* [[Code Tab]]
+* [[Issues Tab]]
+    * [[Issue Page]]
+    * [[Effective Bug Reporting]]
+* [[Pull Request Tab]]
+    * [[Pull Request Page]]
 
 ### Tools
 Documentation regarding tools external to DM and Git.
