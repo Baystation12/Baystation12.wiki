@@ -5,7 +5,7 @@ Documentation regarding setting up and using Git.
 * [[Setting up Git with Tortoise Git]]
 * [[Squashing]]
 
-### GitHub
+### [[GitHub]]
 Making heads or tails of specific GitHub pages, for the uninitiated
 * [[Pull Request Page]]
 
