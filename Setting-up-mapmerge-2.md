@@ -4,7 +4,7 @@ What this means is, jmerge, 1prepare_map.bat, etc should no longer be used, and 
 
 
 ### Prerequisites
-* Mapmerge2 relies on Python 3.6 or greater, available here: https://www.python.org/downloads/
+* Mapmerge2 relies on Python 3.6, available here: https://www.python.org/downloads/
 * Python must also be in your PATH, which is an option in the installer available above.
 * After installing Python, requirements-install.bat in tools/mapmerge2/, which will seek out and grab all the little additional things you need.
 
