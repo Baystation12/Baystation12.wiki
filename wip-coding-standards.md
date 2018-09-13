@@ -64,9 +64,11 @@ When an instance is deleted the ```Destroy()``` proc is automatically called.  I
 	var/list/list_of_references
 	
 /obj/example/New(var/outside_instance)
+	..()
 	src.created_instance = new()
 	src.outside_instance = outside_instance
 	list_of_references = list(created_instance, outside_instance)
+
 /obj/example/Destroy()
 	qdel(created_instance)		// Because we created this instance we are also responsible for deleting it in this particular case. This may not always be the case.
 	created_instance = null
@@ -76,15 +78,37 @@ When an instance is deleted the ```Destroy()``` proc is automatically called.  I
 ```` 
 
 ### Icon State Updates
-The icon_state variable shall, with the exception of type definitions and ```New()```, only be updated in ```update_icon()```, or the relevant proc for the type.
-
-### Movement/loc
-`loc` shall be set by `forceMove()`
+The icon_state variable shall, with the exception of type definitions, ```New()``` or ```Initialize()```, only be updated in ```update_icon()```, or the relevant proc for the type.
 
 ### Direction
 `dir` shall be set by `set_dir()`
 
+### Density
+`density` shall be set by `set_density()`
 
+### Movement/loc
+`loc` shall be set by `forceMove()`
+
+### Name
+`name` shall be set by `SetName()`
+
+### Opacity
+`opeacity` shall be set by `set_opacity()`
+
+### See in Dark
+`see_in_dark` shall be set by `set_see_in_dark()`
+
+### See Invisible
+`see_invisible` shall be set by `set_see_invisible()`
+
+### Set Invisibility
+`invisibility` shall be set by `set_invisibility()`
+
+### Set Sight
+`sight` shall be set by `set_set_sight()`
+
+### Set Stat
+`stat` shall be set by `set_stat()`
 
 # brainstorming zone
 some idea
