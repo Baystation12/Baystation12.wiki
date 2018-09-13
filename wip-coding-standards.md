@@ -83,3 +83,8 @@ The icon_state variable shall, with the exception of type definitions and ```New
 
 ### Direction
 `dir` shall be set by `set_dir()`
+
+
+
+# brainstorming zone
+some idea
