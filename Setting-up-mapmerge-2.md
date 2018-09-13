@@ -22,7 +22,7 @@ If you prefer, you can still manually use the tools much like you could use jmer
 
 ### Converting dmms to TGM
 
-1. Convert: Run **tools/convert.py**
+1. Convert: Run **convert.py**
 1. Choose: Select the ID numbers of the maps you want to convert.
 1. Commit: Commit your changes!
 
