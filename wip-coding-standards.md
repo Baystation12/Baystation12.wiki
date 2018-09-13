@@ -9,16 +9,30 @@ All commits whose authorship dates are not prior to `1420675200 +0000` are assum
 
 ## Responsibilities and formatting
 ### Changelogs
-Changelog entries shall be written with proper punctuation and grammar, in the past tense.
+Changelog entries shall be descriptive, and written with proper punctuation and grammar, in the past tense.
+
 ```
-rscadd: Added Wrench 2.0, available in the supply warehouse and in the autolathe.
-rscdel: Removed NewBar - nobody was ready for this.
+// These are good changelog entries
+rscadd: Added Wrench 2.0, which acts faster, to supply and the autolathe.
+maptweak: Removed the screwdriver that spawned in the bar.
+
+// These are bad
+rscadd: Adds a new wrench.
+maptweak: removed a screwdriver from the bar
 ```
 
-The following changes shall have a descriptive changelog:
+It is _encouraged_ that all player-facing changes are given an appropriate, descriptive changelog entry. The following changes in particular shall have a changelog entry:
 * Adding, modifying or removing objects that players can obtain and interact with.
 * Adding, modifying or removing staff tools.
 * Modifying any map file.
+* Gameplay changes, such as jobs and access.
+* Adding or removing items in non-map files, such as in lockers or vendors.
+
+The following changes typically will not require a changelog:
+* Minor cosmetic changes, such as editing descriptions, icons, or adding sound effects.
+* Minor bug fixes.
+
+Developers may require that a changelog be added for any change, either by commenting as such, or by labelling the PR with the 'Needs Changelog' tag.
 
 ### Testing
 All PRs must be tested by their author. The author is responsible for fixing issues directly caused by their changes under penalty of reversion. 
