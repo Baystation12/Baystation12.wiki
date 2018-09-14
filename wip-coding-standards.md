@@ -86,7 +86,7 @@ The icon_state variable shall, with the exception of type definitions, ```New()`
 ### Density
 `density` shall be set by `set_density()`
 
-### Movement/loc
+### Loc
 `loc` shall be set by `forceMove()`
 
 ### Name
@@ -101,13 +101,13 @@ The icon_state variable shall, with the exception of type definitions, ```New()`
 ### See Invisible
 `see_invisible` shall be set by `set_see_invisible()`
 
-### Set Invisibility
+### Invisibility
 `invisibility` shall be set by `set_invisibility()`
 
-### Set Sight
+### Sight
 `sight` shall be set by `set_set_sight()`
 
-### Set Stat
+### Stat
 `stat` shall be set by `set_stat()`
 
 # brainstorming zone
