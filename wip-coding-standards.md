@@ -76,7 +76,7 @@ When an instance is deleted the ```Destroy()``` proc is automatically called.  I
 	list_of_references.Cut()	// Lists shall always be Cut(), never nulled or len set to 0 as this may cause reference leaks. 
 	return ..()					// Always call the base proc and return the result, unless you have a clear reason not to.
 ```` 
-
+## Var-setter procs
 ### Icon State Updates
 The icon_state variable shall, with the exception of type definitions, ```New()``` or ```Initialize()```, only be updated in ```update_icon()```, or the relevant proc for the type.
 
@@ -93,7 +93,7 @@ The icon_state variable shall, with the exception of type definitions, ```New()`
 `name` shall be set by `SetName()`
 
 ### Opacity
-`opeacity` shall be set by `set_opacity()`
+`opacity` shall be set by `set_opacity()`
 
 ### See in Dark
 `see_in_dark` shall be set by `set_see_in_dark()`
