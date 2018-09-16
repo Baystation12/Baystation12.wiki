@@ -116,4 +116,5 @@ The icon_state variable shall, with the exception of type definitions, ```New()`
 
 # to write
 istool() macros
+
 places where defines are used vs. otherwise (materials, MINUTES, TRUE FALSE etc)
