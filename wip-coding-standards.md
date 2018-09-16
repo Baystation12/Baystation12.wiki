@@ -9,7 +9,7 @@ All commits whose authorship dates are not prior to `1420675200 +0000` are assum
 
 ## Responsibilities and formatting
 ### Changelogs
-Changelog entries shall be descriptive, and written with proper punctuation and grammar, in the past tense.
+Changelog entries shall be descriptive, unbiased (_Changed..._ instead of _Upgraded..._), written with proper punctuation and grammar, and in the past tense.
 
 ```
 // These are good changelog entries
