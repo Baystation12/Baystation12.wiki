@@ -50,10 +50,16 @@ All new pathing shall be absolute. If a change is being made to a code block usi
         do_work()
 ````
 
-### Naming Standards
-todo: decide on a standard
+### Spaces
+Tabs shall be used for indentation.
+
+### Style sheet
+[Span classes](https://github.com/Baystation12/Baystation12/blob/dev/code/stylesheet.dm) shall be used instead of `\red` and so on.
 
 ## Logic
+### Initialize() v. New()
+For new implementations, Initialize() should be used instead of New() when possible.
+
 ### Destroy/qdel()
 ```del()``` is no longer used. When you wish to delete an object instead use ```qdel()```. Keep in mind that unlike ```del(src)```, ```qdel(src)``` does not automatically terminate the current execution context and you must manually ```return``` or otherwise handle the rest of the proc flow.
 When an instance is deleted the ```Destroy()``` proc is automatically called.  In the ```Destroy()``` proc any referenced instances the deleted instance is responsible for shall also be deleted, and all references shall always be cleared. When you implement ```Destroy()``` also remember to return the result of the the base proc, i.e:
@@ -76,6 +82,20 @@ When an instance is deleted the ```Destroy()``` proc is automatically called.  I
 	list_of_references.Cut()	// Lists shall always be Cut(), never nulled or len set to 0 as this may cause reference leaks. 
 	return ..()					// Always call the base proc and return the result, unless you have a clear reason not to.
 ```` 
+
+### Paths as text
+Typing paths as text (in quotation marks) will rarely be accepted, as the compiler will not error if the path as text changes.
+```
+// This is correct and good
+var/path_type = /obj/item/example
+
+// This is incorrect and bad
+var/path_type = "/obj/item/example"
+```
+
+### isTool() macros
+[isTool()](https://github.com/Baystation12/Baystation12/blob/dev/code/_macros.dm) macros shall be used instead of the relevant `istype(W, /path/to/tool)`
+
 ## Var-setter procs
 ### Icon State Updates
 The icon_state variable shall, with the exception of type definitions, ```New()``` or ```Initialize()```, only be updated in ```update_icon()```, or the relevant proc for the type.
@@ -109,12 +129,3 @@ The icon_state variable shall, with the exception of type definitions, ```New()`
 
 ### Stat
 `stat` shall be set by `set_stat()`
-
-# brainstorming zone
-
-
-
-# to write
-istool() macros
-
-places where defines are used vs. otherwise (materials, MINUTES, TRUE FALSE etc)
