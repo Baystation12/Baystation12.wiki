@@ -111,4 +111,9 @@ The icon_state variable shall, with the exception of type definitions, ```New()`
 `stat` shall be set by `set_stat()`
 
 # brainstorming zone
-some idea
+
+
+
+# to write
+istool() macros
+places where defines are used vs. otherwise (materials, MINUTES, TRUE FALSE etc)
