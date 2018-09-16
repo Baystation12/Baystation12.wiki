@@ -97,35 +97,16 @@ var/path_type = "/obj/item/example"
 [isTool()](https://github.com/Baystation12/Baystation12/blob/dev/code/_macros.dm) macros shall be used instead of the relevant `istype(W, /path/to/tool)`
 
 ## Var-setter procs
-### Icon State Updates
-The icon_state variable shall, with the exception of type definitions, ```New()``` or ```Initialize()```, only be updated in ```update_icon()```, or the relevant proc for the type.
-
-### Direction
-`dir` shall be set by `set_dir()`
-
-### Density
-`density` shall be set by `set_density()`
-
-### Loc
-`loc` shall be set by `forceMove()`
-
-### Name
-`name` shall be set by `SetName()`
-
-### Opacity
-`opacity` shall be set by `set_opacity()`
-
-### See in Dark
-`see_in_dark` shall be set by `set_see_in_dark()`
-
-### See Invisible
-`see_invisible` shall be set by `set_see_invisible()`
-
-### Invisibility
-`invisibility` shall be set by `set_invisibility()`
-
-### Sight
-`sight` shall be set by `set_set_sight()`
-
-### Stat
-`stat` shall be set by `set_stat()`
+| Var           | Proc                | Notes                                                                  |
+|---------------|---------------------|------------------------------------------------------------------------|
+| icon_state    | update_icon()       | May also be set in New, Initialise, or the relevant proc for the type. |
+| dir           | set_dir()           |                                                                        |
+| density       | set_density()       |                                                                        |
+| loc           | forceMove()         |                                                                        |
+| name          | SetName()           |                                                                        |
+| opacity       | set_opacity()       |                                                                        |
+| see_in_dark   | set_see_in_dark()   |                                                                        |
+| see_invisible | set_see_invisible() |                                                                        |
+| invisibility  | set_invisibility()  |                                                                        |
+| sight         | set_sight()         |                                                                        |
+| stat          | set_stat()          |                                                                        |
