@@ -30,7 +30,7 @@ Below, we cover some common sources of references that require removal and techn
 	your code
 	. = ..()
 ```
-- You must never sleep in `Destroy`. This means that if you call a proc from `Destroy`, you must make sure that it does not sleep (unless it has `waitfor` set as TRUE).
+- You must never sleep in `Destroy`. This means that if you call a proc from `Destroy`, you must make sure that it does not sleep (unless it has `waitfor` set as FALSE).
 - `Destroy` should not affect the world apart from removing references to the instance and possibly clearing the instance's references to other stuff. This means that you should not cause explosions, print output to the `usr`, or spawn new instances there. These may all be things you want to have happen when your instance is deleted, in which case they should be put into a separate proc (e.g. `die`), which performs them and then calls `qdel(src)` afterwards.
 - `Destroy` should not duplicate actions performed by the parent types' `Destroy` procs. Typical examples are removing things from the `contents`, moving to nullspace to clear the `loc`'s reference to an atom, removing an `obj` or `obj/machinery` from processing in a subsystem, and clearing the user's UI of an `obj/item`. These should only be done if they require special handling and the generic behavior is not suitable.
 - If you have registered for any listeners from the observer system, you need to unregister from all of them in `Destroy` by calling `GLOB.whatever_event.unregister(arguments)`, where the arguments are most likely the same ones you registered with.
