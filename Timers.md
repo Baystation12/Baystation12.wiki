@@ -10,7 +10,7 @@ Timers cannot fire before master controller initialization completes at server s
 
 `flags` is optional, `callback` and `time` are not. `time` can be zero.
 
-SStimer will invoke `callback` after `time` ds have passed. The callback will not block further timers from processing.
+SStimer will invoke `callback` after `time` deciseconds (ds) have passed. The callback will not block further timers from processing.
 
 Generally the first argument should be a `CALLBACK()` call, like `addtimer(CALLBACK(src, .proc/something), 15)`.
 
