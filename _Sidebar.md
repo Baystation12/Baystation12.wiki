@@ -18,7 +18,8 @@ Documentation regarding tools external to DM and Git.
 * [[Setting up mapmerge 2]]
 * [[Automatic changelog generation]]
 
-### API Documentation
+### Documentation
+* [[BYOND Documentation]]
 * [[Timers]]
 * [[Skills]]
 
