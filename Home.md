@@ -1,4 +1,4 @@
-### Welcome to the Baystation12 wiki!
+### Welcome to the Baystation12 repository wiki!
 
 This will serve as a library for documentation, guides and guidelines all relating to contributing to this repository.
 
@@ -22,7 +22,8 @@ Documentation regarding tools external to DM and Git.
 * [[Setting up mapmerge 2]]
 * [[Automatic changelog generation]]
 
-### API Documentation
+### Documentation
+* [[BYOND Documentation]]
 * [[Timers]]
 * [[Skills]]
 
