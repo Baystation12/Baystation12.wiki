@@ -17,18 +17,13 @@ It also has auto-complete, proc helpers as you type, and many other useful featu
 [Open](https://marketplace.visualstudio.com/items?itemName=sandcastle.vscode-open) allows you to open any file in VSC in your default program for running that file. This is useful to open up icon files for the visual editors, as VSC will not open them properly. 
 
 ### Build tasks
-By default, the DM Language Client above includes a 'Build BYOND' task to compile within VSC. I've written a small additional task to allow you to run the client, as if you pressed Control-K in the DM editor.
+By default, the DM Language Client above includes a 'Build BYOND' task to compile within VSC. You'll need to add this task snippet to your tasks.json file.
 
 ```
         {
-            "label": "Run BYOND",
-            "type": "shell",
-            "windows": {
-                "command": "C:PATH/TO/YOUR/INSTALLATION/Baystation12.dmb"
-            },
-            "group": {
-                "kind": "test",
-                "isDefault": true
-            }
+            "label": "Run Test Server",
+            "group": "test",
+            "command": "C:/Program Files (x86)/BYOND/bin/dreamdaemon.exe",
+            "args": ["${workspaceRoot}/baystation12.dmb", "-trusted", "-invisible"]
         }
 ```
