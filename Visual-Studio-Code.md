@@ -32,7 +32,7 @@ By default, the DM Language Client above includes a 'Build BYOND' task to compil
         }
 ```
 
--verbose is optional, but it forces dreamdaemon to continue outputting full runtime error information, very important in testing!
+-verbose is optional, but it forces dreamdaemon to continue outputting full runtime error information. Without it, it can actually cut off some of the runtime info, very important in testing!
 
 -invisible keeps it from being listed on the hub.
 
