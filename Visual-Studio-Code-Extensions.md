@@ -6,4 +6,5 @@ The first extension you'll want is **DM Language Support**, which adds syntax hi
 
 The final extension you need is the **DM Language Server**. The language server allows you to do things like this:
 ![](https://i.imgur.com/JaOnCMF.png)
-![](https://i.imgur.com/JB4QhsU.gifv)
+
+![](https://i.imgur.com/JB4QhsU.gif)
