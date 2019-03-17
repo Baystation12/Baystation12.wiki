@@ -1,7 +1,3 @@
-### Preamble
-
-This article assumes you already have familiarity with VSCode and is geared towards that. If you need more of a tour, 
-
 ### Extensions
 There are several Visual Studio Code extensions designed to make working with the DM language easier and faster.
 
@@ -42,7 +38,6 @@ By default, the DM Language Client above includes a 'Build BYOND' task to compil
 
 -once is an optional switch you can use which stops the server automatically once you log out (but it leaves dreamdaemon running)
 
-### Optional extra setup
-#optional-extra-setup
+###Optional extra setup
 
 This wiki entry is meant to be brief, there's lots more that you can configure to make your life easier over on the [Setting up VSCode for developing with baystation](https://forums.baystation12.net/threads/setting-up-vscode-for-developing-with-baystation.7635/#post-102372) thread if you wish, look at the second post.
