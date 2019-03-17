@@ -31,5 +31,7 @@ By default, the DM Language Client above includes a 'Build BYOND' task to compil
 ```
 
 -verbose is optional, but it forces dreamdaemon to continue outputting full runtime error information, very important in testing!
+
 -invisible keeps it from being listed on the hub.
+
 -once is an optional switch you can use which stops the server automatically once you log out (but it leaves dreamdaemon running)
