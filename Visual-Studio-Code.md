@@ -16,6 +16,8 @@ It also has auto-complete, proc helpers as you type, and many other useful featu
 
 [Open](https://marketplace.visualstudio.com/items?itemName=sandcastle.vscode-open) allows you to open any file in VSC in your default program for running that file. This is useful to open up icon files for the visual editors, as VSC will not open them properly. 
 
+[Bookmarks](https://marketplace.visualstudio.com/items?itemName=alefragnani.Bookmarks) helps mark your place in the code, useful if you do a lot of jumping around between files.
+
 ### Build tasks
 By default, the DM Language Client above includes a 'Build BYOND' task to compile within VSC. You'll need to add this task snippet to your tasks.json file.
 
