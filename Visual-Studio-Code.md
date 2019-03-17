@@ -19,13 +19,13 @@ It also has auto-complete, proc helpers as you type, and many other useful featu
 [Bookmarks](https://marketplace.visualstudio.com/items?itemName=alefragnani.Bookmarks) helps mark your place in the code, useful if you do a lot of jumping around between files.
 
 ### Build tasks
-By default, the DM Language Client above includes a 'Build BYOND' task to compile within VSC. You'll need to add this task snippet to your tasks.json file.
+By default, the DM Language Client above includes a 'Build BYOND' task to compile within VSC. You'll need to add this task snippet to your tasks.json file, and editing the path to your dreamdaemon.exe file.
 
 ```
         {
             "label": "Run Test Server",
             "group": "test",
-            "command": "C:/Program Files (x86)/BYOND/bin/dreamdaemon.exe",
+            "command": "C:/PATH/TO/BYOND/bin/dreamdaemon.exe",
             "args": ["${workspaceRoot}/baystation12.dmb", "-invisible", "-verbose"]
         }
 ```
