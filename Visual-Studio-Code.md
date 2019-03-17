@@ -10,7 +10,7 @@ The final extension you need is the **DM Language Server**. The language server 
 ![](https://i.imgur.com/JaOnCMF.png)
 ![](https://i.imgur.com/JB4QhsU.gif)
 
-It also has auto-complete, proc helpers as you type, and many other useful features. You can find this extension at https://marketplace.visualstudio.com/items?itemName=platymuus.dm-langclient
+It also has auto-complete, proc helpers as you type, and many other useful features. You can find this extension (and documentation on its features) at https://marketplace.visualstudio.com/items?itemName=platymuus.dm-langclient
 
 ### Other extensions
 
