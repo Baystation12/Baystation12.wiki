@@ -18,6 +18,8 @@ It also has auto-complete, proc helpers as you type, and many other useful featu
 
 [Bookmarks](https://marketplace.visualstudio.com/items?itemName=alefragnani.Bookmarks) helps mark your place in the code, useful if you do a lot of jumping around between files.
 
+[gitlens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens) displays the little in line unobtrusive git blames, and a few other informational git related things to help you look up the history of the code.
+
 ### Build tasks
 By default, the DM Language Client above includes a 'Build BYOND' task to compile within VSC. You'll need to add this task snippet to your tasks.json file, and editing the path to your dreamdaemon.exe file.
 
