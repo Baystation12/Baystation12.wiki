@@ -24,6 +24,9 @@ By default, the DM Language Client above includes a 'Build BYOND' task to compil
             "label": "Run Test Server",
             "group": "test",
             "command": "C:/Program Files (x86)/BYOND/bin/dreamdaemon.exe",
-            "args": ["${workspaceRoot}/baystation12.dmb", "-trusted", "-invisible"]
+            "args": ["${workspaceRoot}/baystation12.dmb", "-invisible", "-verbose"]
         }
 ```
+
+-verbose is optional, but it forces dreamdaemon to continue outputting full runtime error information, very important in testing!
+-invisible keeps it from being listed on the hub.
