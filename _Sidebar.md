@@ -17,6 +17,7 @@ Making heads or tails of specific GitHub pages, for the uninitiated.
 Documentation regarding tools external to DM and Git.
 * [[Setting up mapmerge 2]]
 * [[Automatic changelog generation]]
+* [[Visual Studio Code]]
 
 ### Documentation
 * [[BYOND Documentation]]
