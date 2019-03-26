@@ -31,4 +31,4 @@ _Note: This guide is likely only relevant for Windows. CLI commands will be in `
 <br>![](https://i.imgur.com/wRrIg0b.png)
 1. You'll now see the pull request editor gimmick, which is pretty self explanatory. The title is the title of the PR (automatically filled with the 1st commit's subject) and the body is the description, what it does, etc (automatically filled with the commit descriptions)
 1. Click the green 'create pull request' and you've successfully created a pull request! Wow!
-1. After you've opened your pull request, you might want to switch back to the base branch of the repo, dev. You can do that by typing the command `git checkout dev`. After a few days, your repo will be out of date, so you'll need to type `git pull` to update it.
+1. After you've opened your pull request, you might want to switch back to the base branch of the repo, dev. You can do that by typing the command `git checkout dev`. After a few days, your repo will be out of date, so you'll need to type `git pull` to update it. aaa
