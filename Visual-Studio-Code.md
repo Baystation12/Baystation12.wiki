@@ -1,7 +1,7 @@
 ### Extensions
 There are several Visual Studio Code extensions designed to make working with the DM language easier and faster.
 
-To use them, you'll need [Visual Studio Code](https://code.visualstudio.com/) a free editor. 
+To use them, you'll need [Visual Studio Code](https://code.visualstudio.com/), a free editor. 
 
 The primary extension you'll want are:
 * [DM Language Support](https://marketplace.visualstudio.com/items?itemName=gbasood.byond-dm-language-support) - Adds syntax highlighting for .dm, .dmm and .dme files.
