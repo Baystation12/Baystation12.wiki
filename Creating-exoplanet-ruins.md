@@ -63,17 +63,16 @@ Now that your defines and map are both finished, you need to tell the exoplanet 
 
 Now compile, load up your map and test! You may need to load the game multiple times to get the planet type you need. _For testing purposes, you can set your cost to 0.1 to basically guarantee that it will spawn._ Once you're happy with the results, it's time to make Travis happy with the results, too. 
 
-You'll need to provide exemptions for any area you created, because they likely won't conform to the standards and rules established. This is unfortunately a rather fiddly process. 
+You'll need to provide exemptions for any area you created, because they likely won't conform to the standards and rules established. This is, unfortunately, a rather fiddly process. 
+
+Exceptions are set up in lists are part of the map template definition.
 
 As a rule of thumb:
-* All areas need to be exempted from the area usage test, as they may not be spawned.
-* Areas should be exempted from the area coherency test if and only if the template is using the TEMPLATE_FLAG_ALLOW_DUPLICATES flag. This test makes sure that areas are connected, rather than in several disjoint pieces.
-* Areas with APCS, vents or scrubbers will need to **not** exempt themselves from those tests. Outdoor areas or ones without these objects (intentionally) will need to be exempted.
+* All areas need to be exempted from the area usage test, as they may not be spawned. By default all `/area/map_template` areas are exempt, so if you used that as parent type for all areas, this step is done. Otherwise, you need to add them to `area_usage_test_exempted_areas`
+* Areas should be exempted from the area coherency test if and only if the template is using the TEMPLATE_FLAG_ALLOW_DUPLICATES flag. This test makes sure that areas are connected, rather than in several disjoint pieces. These go into `area_coherency_test_exempt_areas`
+* Areas with APCS, vents or scrubbers will need to **not** exempt themselves from those tests. Outdoor areas or ones without these objects (intentionally) will need to be exempted. These go into `apc_test_exempt_areas`
 
-The test exemptions are located in these files:
-* maps/overmap_example/overmap_unit_testing.dm
-* maps/torch/torch_unit_testing.dm
+You can see the way exception lists are set up in this file:
 * maps/~mapsystem/maps_unit_testing.dm
-* maps/away_sites_testing/away_sites_testing_unit_testing.dm
 
 Now you're ready to open your pull request and do battle with Travis! As always, ask in #coding if you need any assistance.
