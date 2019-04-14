@@ -1,34 +1,103 @@
-_Note: This guide is likely only relevant for Windows. CLI commands will be in `code blocks.`_
+This guide is intended for windows, but may be applicable in part to other operating systems. Lines beginning with `>` are commands, and the `>` should be omitted when running them.
 
-1. Go to https://git-scm.com/download and download the relevant version.
-1. Create a GitHub account, if you've not done so already. It's helpful if your name there is similar to the one you use on Discord/IRC/the forum.
-1. Install Git, leaving everything at their defaults.
-1. Open the command line (WIN-X -> Command Prompt)
-1. Enter the following commands to set up your Git identity:
-    * git config --global user.name "your name" (can be your real name or username or whatever you want, but it will be viewable
-    * git config --global user.email "email@example.com" (same deal as above, this should be a real email address, and probably the same as the one you registered on github with)
+# Initial Setup
 
-1. Go to https://github.com/Baystation12/Baystation12 and click the Fork button in the top-right. GitHub will do some stuff.
-1. It's time to download the repo, so find a folder you're happy the files being in and use the `cd` command (ex: `cd C:\folder\folder`, and remember you can copy-paste into command prompt) to move there, or open the command prompt there using the File tab.
-<br>![](https://i.imgur.com/fT3g2Uk.jpg)
+Before you can submit pull requests (PRs), some setup is required. This should only need to be done once, or partially if you change computers or delete your repository folder.
 
-1. Enter the command `git clone https://github.com/Baystation12/Baystation12.git` and wait for it to complete.
-1. Once it's complete, you'll need to `cd Baystation12` - then enter `git status` to ensure that cloning was successful. You should see
-**On branch dev - Your branch is up to date with origin/dev - Nothing to commit, working tree clean**
-1. Now enter `git remote add fork https://github.com/YOUR GITHUB USER NAME/Baystation12.git`. This will be what you commit and push to so you can open pull requests to the main repository.
-1. Now you need to create and switch to a new branch. Type `git branch nameofbranch` to create a branch, then `git checkout nameofbranch` to switch to it. You should get confirmation messages for the checkout command, such as **'Switched to branch 'nameofbranch'**
-1. It's time to make some changes. Open a file in your local copy and change anything. This is just for testing and demonstration purposes, so anything is fine. Then type `git status` and you'll see a message about changes not staged for commit.
-    * If you're making real changes, always remember to compile and test your changes before opening your pull request.
+## Install Git
 
-1. Type `git commit -a` and a text editor will open. Crazy, right? Any lines preceded by a hashtag/pound sign/# is a comment - Type your commit message above these lines.
-1. Once you've finished writing your commit, save the text file and close the text editor. The command line will do some stuff and then give you your commit subject and a short summary of changes.
-<br>![](https://i.imgur.com/f37t3bF.png)
-1. Now it's time to push your changes to your fork. Enter the following command: `git push fork`. This shoves your branch's changes up to your repo.
-<br>![](https://i.imgur.com/8Y2saUm.png)
-1. Head back to https://github.com/Baystation12/Baystation12 and click the New Pull Request button (if you don't see the green button on the left hand side, which I couldn't get to show up for this guide, but you'll know it if you see it)
-<br>![](https://i.imgur.com/o4i6HFu.png)
-1. Once you're in the pull request menu, first click 'Compare accross forks, then select your repository from the list, then select your branch from the menu named 'compare: dev'.
-<br>![](https://i.imgur.com/wRrIg0b.png)
-1. You'll now see the pull request editor gimmick, which is pretty self explanatory. The title is the title of the PR (automatically filled with the 1st commit's subject) and the body is the description, what it does, etc (automatically filled with the commit descriptions)
-1. Click the green 'create pull request' and you've successfully created a pull request! Wow!
-1. After you've opened your pull request, you might want to switch back to the base branch of the repo, dev. You can do that by typing the command `git checkout dev`. After a few days, your repo will be out of date, so you'll need to type `git pull` to update it.
+First, go to <https://git-scm.com/download> and download the setup file for your operating system.
+
+Run the installer (requires admin elevation), and configure the following options (leaving others as defaults):
+
+- Set the default editor to something other than vim - VSC or Notepad++ are good options if you have them installed, otherwise use Nano.
+- For 'Adjusting your PATH environment', set it to the middle option - 'Git from the command line'.
+- For 'Configuring the line ending conversions', set to either of the top two options.
+
+## Configure Git
+
+Open the command prompt (Win+X -> PowerShell on Windows 10), and enter the following commands, adjusting as appropriate.
+```
+> git config --global user.name "UristMcContributor"
+> git config --global user.email urist@example.com
+```
+
+**Note: These values will be visible in the public commit log.** Try to use an email address that's associated with your GitHub account so that the web UI can properly attribute commits.
+
+## Fork the Repo
+
+If you haven't already, fork the BS12 repo by clicking the 'Fork' button in the top right - this will create a copy of the repo on your account that you can modify. Don't change the repo name if prompted.
+
+## Clone your fork
+
+In a command prompt, `cd` into the directory where you want your repository to be saved, then run:
+
+```
+> git clone https://github.com/YOURUSERNAME/Baystation12.git
+```
+
+This will make a local copy of your fork on your computer that you can edit.
+
+## Setup Remotes
+
+`cd` into the folder that the above step created, and run the following:
+
+```
+> git remote add upstream https://github.com/Baystation12/Baystation12.git
+> git fetch --all
+```
+
+This will allow you to fetch commits from bay's repo to update your branches.
+
+# Pull Request Workflow
+
+The rest of this guide is focussed on the general pull request workflow that you'll need to submit pull requests to the repository.
+
+## Create a Branch
+
+In your repository folder, run:
+
+```
+> git fetch --all
+> git checkout -b YOURBRANCHNAME upstream/dev
+```
+
+This will create a new branch named `YOURBRANCHNAME` with all commits from the upstream bay repo.
+
+## Add Commits
+
+You can stage files for commit using the `git add` subcommand. Git will stage every path after `add`, and you can stage multiple files at once. The asterisk (*) character can be used as a wildcard.
+
+Examples:
+
+- Stage one file: `git add file1`
+- Stage multiple files: `git add file1 file2 code/file3`
+- Stage a directory: `git add code/foobars/*`
+
+Once all your changes are staged, run `git commit -m "YOURMESSAGE"` to commit them. A message must be supplied, and it should be under 60 characters if possible.
+
+## Pushing to a Remote
+
+Once your commit(s) have been made, you then must push your changes to the remote (GitHub) in order to have them show in a PR.
+
+If the branch is new and has not been pushed to GitHub yet, do: `git push -u origin YOURBRANCHNAME`
+
+If the branch has already been pushed to GitHub in the past, just do: `git push`
+
+## Making a Pull Request
+
+Once your changes are complete, you need to submit a pull request so that maintainers can review and merge your code.
+
+### The Trivial Way
+
+When you push to your fork, git CLI should give you a link that will directly take you to the PR editor for your branch. Just fill in the title and PR body and you should be good to go.
+
+### The Easy Way
+
+If you have just pushed your branch recently, making a PR is very easy. Go to https://github.com/Baystation12/Baystation12 and look for a button that says 'Compare & Pull Request'. Clicking this button should open the new PR page with the correct branches already selected for you. Fill in your title and PR body, and click 'Create pull request.'
+
+### The Less Easy Way
+
+If you haven't pushed to your branch recently, you'll need to explicitly tell GitHub which branch you want to PR. Click the 'New pull request' button on the repository page, then click the 'compare across forks' hyperlink under the page title.
+
+Change 'head repository' to your repository, then change the 'compare' drop-down beside it to your branch. Once this is done, the PR editor should open and you should be able to continue like with the easy way.
