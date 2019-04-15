@@ -11,7 +11,7 @@ The primary extension you'll want are:
 ![](https://i.imgur.com/JB4QhsU.gif)
 ![](https://i.imgur.com/JaOnCMF.png)
 
-It also has auto-complete, proc helpers as you type, and many other useful features. You can find this extension (and documentation on its features) at 
+It also has auto-complete, proc helpers as you type, and many other useful features.
 
 ### Other extensions
 
