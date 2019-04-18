@@ -4,7 +4,7 @@ The format is as follows:
 
 ```
 :cl: your name (optional, autofills from github name if not set here)
-prefix: A short description of your change, preferably with proper capitalisation and punctuation.
+prefix: A short description of your change, preferably with proper capitalization and punctuation.
 prefix: Another short description, if applicable.
 etc...
 etc...
