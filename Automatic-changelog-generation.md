@@ -5,11 +5,11 @@ The automatic changelog system allows you to quickly generate a changelog withou
 Changelogs MUST:
 * Be accurate to the changes made.
    * Changing something you do not like that is functioning as intended is not a bugfix.
-* Be written from an OOC perspective.
 
 Changelogs SHOULD:
 * Be written with proper punctuation and capitalisation.
 * Be as concise as possible without withholding important information.
+* Be written from an OOC perspective.
 
 ## Template
 ```
