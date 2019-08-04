@@ -1,28 +1,34 @@
-The automatic changelog system allows you to quickly generate a changelog without having to deal with any files on your end. All you need to do is type the format correctly somewhere in your pull request's original post, preferably at the top or the bottom.
+## Overview
+The automatic changelog system allows you to quickly generate a changelog without having to deal with any files on your end. All you need to do is type the format correctly somewhere in your pull request's original post.
 
-The format is as follows:
+## Rules and guidelines
+Changelogs MUST:
+* Be accurate to the changes made.
+   * Changing something you do not like that is functioning as intended is not a bugfix.
+* Be written from an OOC perspective.
 
+Changelogs SHOULD:
+* Be written with proper punctuation and capitalisation.
+* Be as concise as possible without withholding important information.
+
+## Template
 ```
-:cl: your name (optional, autofills from github name if not set here)
-prefix: A short description of your change, preferably with proper capitalization and punctuation.
-prefix: Another short description, if applicable.
-etc...
-etc...
+:cl: YourName (This autofills from your GitHub name, if not set)
+tag: A summary of changes made.
 /:cl:
 ```
 
-The most commonly used valid changelog prefix tags are as follows:
-
-* `rscadd` - Adding a feature
-* `rscdel` - Removing a feature
-* `tweak` - Changing an existing feature
-* `bugfix` - Fixing an intended functionality that is not working, or correcting an oversight - changing something you do not like that is intended is **NOT** a bugfix.
-* `maptweak` - Changing something on a map, or adding a new away site.
+## Commonly used tags
+* `rscadd` - Adding a feature.
+* `rscdel` - Removing a feature.
+* `tweak` - Changing an existing feature.
+* `bugfix` - Fixing an intended functionality that is not working, or correcting an oversight.
+* `maptweak` - Changing something on a map, or adding a new away site. In 99% of cases, all map changes are `maptweak`.
 * `spellcheck` - Spelling and grammar fixes.
 
-Some less used but still valid prefix tags are:
-
-* `balance` - A step up from 'tweak', usually reserved for big changes.
+## Uncommon tags
+* `admin` - Adding, removing or changing administrative tools.
+* `balance` - Changing an existing feature in such a way that it may broadly impact game balance; usually reserved for larger changes.
 * `soundadd` - Adding new sounds, usually covered by `rscadd` unless you're only adding the sounds themselves.
 * `sounddel` - Ditto as above with `rscdel`
 * `imageadd` - Adding new icons; same situation as `soundadd` - usually you're adding something that uses these icons, so this isn't needed
@@ -30,7 +36,7 @@ Some less used but still valid prefix tags are:
 * `experiment` - For experimental changes and tests that are intended to be temporary.
 * `wip` - For works in progress. You probably won't get away with using this one.
 
-Examples:
+## Examples
 ```
 :cl: sabiram
 rscadd: Added a new species of goat.
