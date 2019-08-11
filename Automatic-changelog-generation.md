@@ -1,16 +1,5 @@
 ## Overview
-The automatic changelog system allows you to quickly generate a changelog without having to deal with any files on your end. All you need to do is type the format correctly somewhere in your pull request's original post.
-
-## Rules and guidelines
-Changelogs MUST:
-* Be accurate to the changes made.
-   * Changing something you do not like that is functioning as intended is not a bugfix.
-* Credit the original author, if the changes are a port or abandoned code. See final example below.
-
-Changelogs SHOULD:
-* Be written with proper punctuation and capitalisation.
-* Be as concise as possible without withholding important information.
-* Be written from an OOC perspective.
+The automatic changelog system allows you to quickly generate a changelog without having to deal with any files on your end. All you need to do is type the format correctly somewhere in your pull request's original post. Be sure to refer to the [[changelog rules and guidelines]] regularly.
 
 ## Template
 ```
