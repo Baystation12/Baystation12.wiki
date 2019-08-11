@@ -5,6 +5,7 @@ The automatic changelog system allows you to quickly generate a changelog withou
 Changelogs MUST:
 * Be accurate to the changes made.
    * Changing something you do not like that is functioning as intended is not a bugfix.
+* Credit the original author, if the changes are a port or abandoned code. See final example below.
 
 Changelogs SHOULD:
 * Be written with proper punctuation and capitalisation.
@@ -49,5 +50,11 @@ spellcheck: Fixed goat being spelled 'gaot'.
 :cl:
 rscdel: Removed functionality where screwdrivers could be used to drive screws.
 bugfix: Fixed screwdriver icons.
+/:cl:
+```
+Example of a changelog crediting an original author:
+```
+:cl: CoderDude27, babydoll
+rscadd: Ported dog bicycles from /tg/station.
 /:cl:
 ```
