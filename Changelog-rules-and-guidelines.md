@@ -1,7 +1,7 @@
 ### Changelogs MUST:
 * Be accurate to the changes made.
    * Changing something you do not like that is functioning as intended is not a bugfix.
-* Credit the original author, if the changes are a port or abandoned code. See final example below.
+* Credit the original author, if the changes are a port or abandoned code.
 
 ### Changelogs SHOULD:
 * Be written with proper punctuation and capitalisation.
