@@ -7,3 +7,11 @@
 * Be written with proper punctuation and capitalisation.
 * Be as concise as possible without withholding important information.
 * Be written from an OOC perspective.
+
+### Examples
+Example of a changelog documenting a port, crediting the original author:
+```
+:cl: DuckGuy25
+rscadd: Added ducks, ported from DuckStation25
+/:cl:
+```
