@@ -12,6 +12,6 @@
 Example of a changelog documenting a port, crediting the original author:
 ```dm
 :cl: DuckGuy25 //ORIGINAL AUTHOR 
-rscadd: Added ducks, ported from DuckStation25 //DETAILING WHAT IS ADDED, AND WHERE FROM
+rscadd: Added ducks, ported from DuckStation25. //DETAILING WHAT IS ADDED, AND WHERE FROM
 /:cl:
 ```
