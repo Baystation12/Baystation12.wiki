@@ -10,8 +10,8 @@
 
 ### Examples
 Example of a changelog documenting a port, crediting the original author:
-```
-:cl: DuckGuy25
-rscadd: Added ducks, ported from DuckStation25
+```dm
+:cl: DuckGuy25 //ORIGINAL AUTHOR 
+rscadd: Added ducks, ported from DuckStation25 //DETAILING WHAT IS ADDED, AND WHERE FROM
 /:cl:
 ```
