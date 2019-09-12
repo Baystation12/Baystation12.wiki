@@ -34,7 +34,7 @@ Documentation regarding tools external to DM and Git.
 
 ### Standards
 Standards and guidelines regarding commenting, contributor conduct and coding standards.
-* [Code of Conduct](../tree/dev/.github/CODE_OF_CONDUCT.md)
+* [Code of Conduct](../tree/dev/docs/CODE_OF_CONDUCT.md)
 * [[Developer Policies]]
 * [[Changelog rules and guidelines]]
 * [[Contributor]] Discord role
