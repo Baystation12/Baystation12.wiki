@@ -1,7 +1,6 @@
 Mapmerge2 is an alternative method of map formatting designed to produce a more readable diff (which is helpful for reviewing purposes) and produce less conflicts (which is good for everyone).
 
-What this means is, jmerge, 1prepare_map.bat, etc should no longer be used, and will no longer be accepted.
-
+**If you are only planning on making a one time contribution, it might be best skipping to [[Manual use|Setting up mapmerge 2#Manual use]]**
 
 ### Prerequisites
 * Mapmerge2 relies on Python 3.6, available here: https://www.python.org/downloads/
