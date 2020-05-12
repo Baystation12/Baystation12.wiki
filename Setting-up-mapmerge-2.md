@@ -21,8 +21,6 @@ This should automatically do everything for you now when committing a change.
 
 Your map has now been formatted correctly and can be committed. 
 
-***
-
 ### Converting dmms to TGM
 
 1. Run `convert.py`.
