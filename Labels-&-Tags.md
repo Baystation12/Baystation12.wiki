@@ -33,7 +33,7 @@ These other labels may be applied as deemed relevant by a maintainer.
 Pull requests are given a series of labels for categorization purposes and notifications to other maintainers of actions needed on merge, or reasons not to merge.
 
 ## Categorization Labels
-These labels are generally tied to the labels used for changelog generation and are generally assigned by maintainers or a bot in tandem with author-provided changelogs. See the [Automatic changelog generation](https://github.com/Baystation12/Baystation12/wiki/Automatic-changelog-generation) page for more details on changelogs.
+These labels are generally tied to the labels used for changelog generation and are generally assigned by maintainers or a bot in tandem with author-provided changelogs. See [[Automatic changelog generation]] for more details on changelogs.
 - [Admin](https://github.com/Baystation12/Baystation12/labels/Admin) - Contains changes that affect administration. Tied to the `admin` changelog tag.
 - [Balance/Rebalance ](https://github.com/Baystation12/Baystation12/labels/Balance%2FRebalance) - Contains changes intended to adjust the balance of game mechanics. Tied to the `balance` changelog tag, but could also be paired with the Tweak label for smaller-scale passes.
 - [Feature](https://github.com/Baystation12/Baystation12/labels/Feature) - Adds new functionality to the game. Tied to the `rscadd` changelog tag.
@@ -52,8 +52,8 @@ These labels indicate there is one reason or another to not merge the pull reque
 - [Awaiting Lore (DNM) ✎](https://github.com/Baystation12/Baystation12/labels/Awaiting%20Lore%20%28DNM%29%20%E2%9C%8E) - The contents of the PR require review and approval from a relevant lore maintainer. This label is removed once a lore maintainer has given their approval.
 - [Has Dependencies](https://github.com/Baystation12/Baystation12/labels/Has%20Dependencies) - The PR relies on changes from other PRs or updates that have not been merged/applied yet.
 - [Needs Changelog (DNM)](https://github.com/Baystation12/Baystation12/labels/Needs%20Changelog%20%28DNM%29) - Contains player-made changes that need to be documented in a changelog, or the changelog isn't accurate to the current state of changes. See [Automated changelog generation](https://github.com/Baystation12/Baystation12/wiki/Automatic-changelog-generation) for more details.
-- [Needs Map Clean (DNM)](https://github.com/Baystation12/Baystation12/labels/Needs%20Map%20Clean%20%28DNM%29) - Contains edits to .dmm files that have not been run through a map merger/cleaner. See [Setting up mapmerge 2](https://github.com/Baystation12/Baystation12/wiki/Setting-up-mapmerge-2) for more details.
-- [Needs Squash (DNM)](https://github.com/Baystation12/Baystation12/labels/Needs%20Squash%20%28DNM%29) - PR contains multiple commits that need to be squashed together before approval. See [Squashing](https://github.com/Baystation12/Baystation12/wiki/Squashing) for more details.
+- [Needs Map Clean (DNM)](https://github.com/Baystation12/Baystation12/labels/Needs%20Map%20Clean%20%28DNM%29) - Contains edits to .dmm files that have not been run through a map merger/cleaner. See [[Setting up mapmerge 2]] for more details.
+- [Needs Squash (DNM)](https://github.com/Baystation12/Baystation12/labels/Needs%20Squash%20%28DNM%29) - PR contains multiple commits that need to be squashed together before approval. See [[Squashing]] for more details.
 - [Needs 513 (DNM)](https://github.com/Baystation12/Baystation12/labels/Needs%20513%20%28DNM%29) - The PR requires updating the server to byond version 513 before it can be merged, typically due to relying on new built-in procs or functionality not available in 512.
 - [Do Not Merge](https://github.com/Baystation12/Baystation12/labels/Do%20Not%20Merge) - General DNM flag for cases not covered by other DNM labels.
 
