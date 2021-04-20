@@ -39,7 +39,7 @@ These labels are generally tied to the labels used for changelog generation and 
 - [Feature](https://github.com/Baystation12/Baystation12/labels/Feature) - Adds new functionality to the game. Tied to the `rscadd` changelog tag.
 - [Fix](https://github.com/Baystation12/Baystation12/labels/Fix) - Fixes a bug, error, issues, etc. Tied to the `bugfix` changelog tag.
 - [Grammar and Formatting](https://github.com/Baystation12/Baystation12/labels/Grammar%20and%20Formatting) - Fixes existing grammar or text/HTML formatting issues. Tied to the `spellcheck` changelog tag.
-- [Map](https://github.com/Baystation12/Baystation12/labels/Map) - Contains changes to .dmm files or code within specific map directories. Tied to the `maptweak` changelog tag.
+- [Map](https://github.com/Baystation12/Baystation12/labels/Map) - Contains changes to .dmm files. Tied to the `maptweak` changelog tag.
 - [Refactor](https://github.com/Baystation12/Baystation12/labels/Refactor) - Contains a refactor, rewrite, overhaul, etc of existing functionality. Usually doesn't include any player-facing changes, and isn't tied to a changelog tag.
 - [Revert/Removal ](https://github.com/Baystation12/Baystation12/labels/Revert%2FRemoval) - Reverts a previous PR or removes existing functionality. Tied to the `rscdel` changelog tag.
 - [Sound](https://github.com/Baystation12/Baystation12/labels/Sound) - Contains changes to sound/music files, how sounds/music are handled, or what sounds/musics are played in a given circumstance with no other associated tweaks. Tied to the `soundadd` and `sounddel` changelog tags.
