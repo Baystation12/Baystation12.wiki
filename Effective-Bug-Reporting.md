@@ -32,4 +32,4 @@ I'll explain the purpose of each of the fields you will be presented to fill out
 #### Issue bingo
 * A series of checkboxes that give us some more miscellaneous information. Lying in these helps no one.
 
-Thanks for reading. Contact me on discord (@sabiram) if you have any questions.
+Thanks for reading. Contact `@developers` on discord if you have any questions.
