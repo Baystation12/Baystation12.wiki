@@ -28,6 +28,7 @@ Documentation regarding tools external to DM and Git.
 ### Content creation guides
 * [[Creating exoplanet ruins]]
 * [[Guide to Garbage Collection]]
+* [[Guide to SpacemanDMM Docblocks]]
 
 ### Standards
 Standards and guidelines regarding commenting, contributor conduct and coding standards.
