@@ -4,7 +4,7 @@ _*Except defines, those are special snowflakes that don't parse correctly_
 
 Here's an example of what a parsed docblock looks like in VSC, and the code that generated it:
 
-![](https://i.imgur.com/wwjlKvo.png)
+
 
 ```dm
 /**
