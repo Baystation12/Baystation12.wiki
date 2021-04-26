@@ -12,7 +12,7 @@ Making heads or tails of specific GitHub pages, for the uninitiated.
     * [[Effective Bug Reporting]]
 * [[Pull Request Tab]]
     * [[Pull Request Page]]
-* [[Labels-and-Tags]]
+* [[Labels and Tags]]
 
 ### Tools
 Documentation regarding tools external to DM and Git.
