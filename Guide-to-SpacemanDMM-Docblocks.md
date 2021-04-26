@@ -1,6 +1,4 @@
-SpacemanDMM, one of our recommended plugins for Visual Studio Code, includes a feature called `dmdoc` that lets VSC parse 'docblocks', or blocks of documentation. This results in these documentation blocks appearing whenever you hover over a reference to a var, proc, or essentially anything* anywhere in the code.
-
-_*Except defines, those are special snowflakes that don't parse correctly_
+SpacemanDMM, one of our recommended plugins for Visual Studio Code, includes a feature called `dmdoc` that lets VSC parse 'docblocks', or blocks of documentation. This results in these documentation blocks appearing whenever you hover over a reference to a var, proc, or essentially anything _(Except defines, those are special snowflakes that don't parse correctly)_ anywhere in the code.
 
 Here's an example of what a parsed docblock looks like in VSC, and the code that generated it:
 
