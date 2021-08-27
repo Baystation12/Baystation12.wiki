@@ -49,6 +49,14 @@ This will make a local copy of your fork on your computer that you can edit.
 
 This will allow you to fetch commits from bay's repo to update your branches.
 
+## Configure Git Blame Ignore
+
+If you use git blame through the command line, you'll likely notice a lot of lines showing PRs relating to line ending changes or other superfluous formatting changes that aren't what you're looking for. The following will tell git to ignore all commits listed in the `.git-blame-ignore-revs` file when running git blame.
+
+```
+> git config blame.ignoreRevsFile .git-blame-ignore-revs
+```
+
 # Pull Request Workflow
 
 The rest of this guide is focussed on the general pull request workflow that you'll need to submit pull requests to the repository.
