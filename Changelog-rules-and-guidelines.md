@@ -9,6 +9,25 @@
 * Be as concise as possible without withholding important information.
 * Be written from an OOC perspective.
 
+### Valid Prefixes
+* rscadd
+* rscdel
+* bugfix
+* wip
+* tweak
+* experiment
+* spellcheck
+* soundadd
+* sounddel
+* imageadd
+* imagedel
+* balance
+* code
+* refactor
+* config
+* admin
+* server
+
 ### Examples
 Example of a changelog documenting a port, crediting the original author:
 ```dm
