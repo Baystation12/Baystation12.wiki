@@ -28,6 +28,10 @@
 * admin
 * server
 
+### See Also
+- https://github.com/Baystation12/Baystation12/blob/dev/html/changelogs/__CHANGELOG_README.txt
+- https://github.com/Baystation12/Baystation12/blob/dev/html/changelogs/example.yml
+
 ### Examples
 Example of a changelog documenting a port, crediting the original author:
 ```dm
