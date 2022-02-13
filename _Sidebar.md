@@ -37,3 +37,4 @@ Standards and guidelines regarding commenting, contributor conduct and coding st
 * [[Changelog rules and guidelines]]
 * [[Contributor]] Discord role
 * [Licensing](../tree/dev/.github/CONTRIBUTING.md)
+* [[Guide-to-SpacemanDMM-Docblocks]]
