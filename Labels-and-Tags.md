@@ -34,38 +34,21 @@ Pull requests are given a series of labels for categorization purposes and notif
 
 ## Categorization Labels
 These labels are generally tied to the labels used for changelog generation and are generally assigned by maintainers or a bot in tandem with author-provided changelogs. See [[Automatic changelog generation]] for more details on changelogs.
-- [Admin](https://github.com/Baystation12/Baystation12/labels/Admin) - Contains changes that affect administration. Tied to the `admin` changelog tag.
-- [Balance/Rebalance ](https://github.com/Baystation12/Baystation12/labels/Balance%2FRebalance) - Contains changes intended to adjust the balance of game mechanics. Tied to the `balance` changelog tag, but could also be paired with the Tweak label for smaller-scale passes.
-- [Feature](https://github.com/Baystation12/Baystation12/labels/Feature) - Adds new functionality to the game. Tied to the `rscadd` changelog tag.
-- [Fix](https://github.com/Baystation12/Baystation12/labels/Fix) - Fixes a bug, error, issues, etc. Tied to the `bugfix` changelog tag.
-- [Grammar and Formatting](https://github.com/Baystation12/Baystation12/labels/Grammar%20and%20Formatting) - Fixes existing grammar or text/HTML formatting issues. Tied to the `spellcheck` changelog tag.
 - [Map](https://github.com/Baystation12/Baystation12/labels/Map) - Contains changes to .dmm files. Tied to the `maptweak` changelog tag.
-- [Refactor](https://github.com/Baystation12/Baystation12/labels/Refactor) - Contains a refactor, rewrite, overhaul, etc of existing functionality. Usually doesn't include any player-facing changes, and isn't tied to a changelog tag.
 - [Repo](https://github.com/Baystation12/Baystation12/labels/Repo) - Contains changes that affect the repository itself. Tests, documentation, GitHub or git metadata, code editor settings, actions, etc.
-- [Revert/Removal ](https://github.com/Baystation12/Baystation12/labels/Revert%2FRemoval) - Reverts a previous PR or removes existing functionality. Tied to the `rscdel` changelog tag.
 - [Sound](https://github.com/Baystation12/Baystation12/labels/Sound) - Contains changes to sound/music files, how sounds/music are handled, or what sounds/musics are played in a given circumstance with no other associated tweaks. Tied to the `soundadd` and `sounddel` changelog tags.
 - [Sprites](https://github.com/Baystation12/Baystation12/labels/Sprites) - Contains changes to .dmi files or to existing `icon_state` vars with no other associated tweaks. Tied to the `imgadd` and `imgdel` changelog tags.
-- [Tools](https://github.com/Baystation12/Baystation12/labels/Tools) - Contains updates to files in the `tools/` directory.
-- [Tweak](https://github.com/Baystation12/Baystation12/labels/Tweak) - Contains general changes to existing code. Tied to the `tweak` changelog tag.
 
 ## Do Not Merge Labels
 These labels indicate there is one reason or another to not merge the pull request.
 - [Awaiting Lore (DNM) ✎](https://github.com/Baystation12/Baystation12/labels/Awaiting%20Lore%20%28DNM%29%20%E2%9C%8E) - The contents of the PR require review and approval from a relevant lore maintainer. This label is removed once a lore maintainer has given their approval.
 - [Has Dependencies](https://github.com/Baystation12/Baystation12/labels/Has%20Dependencies) - The PR relies on changes from other PRs or updates that have not been merged/applied yet.
-- [Needs Changelog (DNM)](https://github.com/Baystation12/Baystation12/labels/Needs%20Changelog%20%28DNM%29) - Contains player-made changes that need to be documented in a changelog, or the changelog isn't accurate to the current state of changes. See [Automated changelog generation](https://github.com/Baystation12/Baystation12/wiki/Automatic-changelog-generation) for more details.
-- [Needs Map Clean (DNM)](https://github.com/Baystation12/Baystation12/labels/Needs%20Map%20Clean%20%28DNM%29) - Contains edits to .dmm files that have not been run through a map merger/cleaner. See [[Setting up mapmerge 2]] for more details.
-- [Needs Squash (DNM)](https://github.com/Baystation12/Baystation12/labels/Needs%20Squash%20%28DNM%29) - PR contains multiple commits that need to be squashed together before approval. See [[Squashing]] for more details.
-- [Needs 513 (DNM)](https://github.com/Baystation12/Baystation12/labels/Needs%20513%20%28DNM%29) - The PR requires updating the server to byond version 513 before it can be merged, typically due to relying on new built-in procs or functionality not available in 512.
 - [Do Not Merge](https://github.com/Baystation12/Baystation12/labels/Do%20Not%20Merge) - General DNM flag for cases not covered by other DNM labels.
 
 ## Status Labels
 These indicate a general status of a pull request.
 - [Awaiting Author](https://github.com/Baystation12/Baystation12/labels/Awaiting%20Author) - The maintainer is waiting for a response or update from the author before proceeding with a review or merge.
-- [Last Chance :hourglass_flowing_sand:](https://github.com/Baystation12/Baystation12/labels/Last%20Chance%20%3Ahourglass_flowing_sand%3A) - The pull request has not been given approval by a maintainer and will either be reviewed and approved, or closed.
-- [Merge Conflicts ☠](https://github.com/Baystation12/Baystation12/labels/Merge%20Conflicts%20%E2%98%A0) - Has merge conflicts that need to be resolved.
-- [Ready for Review](https://github.com/Baystation12/Baystation12/labels/Ready%20for%20Review) - The pull request has been updated since the last review and is ready for re-review.
 - [Stale ⚰️](https://github.com/Baystation12/Baystation12/labels/Stale%20%E2%9A%B0%EF%B8%8F) - The PR has not been updated and appears to have been abandoned. Generally, these are closed within 24-30 days of the label being applied if there are no further updates in that time.
-- [Work In Progress](https://github.com/Baystation12/Baystation12/labels/Work%20In%20Progress) - Deprecated in favor of Github's 'Draft PR' system. Indicates the PR is currently a work in progress and not yet ready for final review.
 
 ## Merge Reminders
 These labels exist as general reminders that specific actions are required before or after merging the PR.
