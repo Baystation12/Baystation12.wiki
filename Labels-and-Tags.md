@@ -33,7 +33,7 @@ These other labels may be applied as deemed relevant by a maintainer.
 Pull requests are given a series of labels for categorization purposes and notifications to other maintainers of actions needed on merge, or reasons not to merge.
 
 ## Categorization Labels
-These labels are generally tied to the labels used for changelog generation and are generally assigned by maintainers or a bot in tandem with author-provided changelogs. See [[Automatic changelog generation]] for more details on changelogs.
+These labels are used to indicate specific types of files or changes are made in the PR. These exist to alert devs they may need to check specific action outputs (I.e. icondiffs and mapdiffs), or consider additional things when reviewing (I.e., copyright/ownership of sound files or sprites).
 - [Map](https://github.com/Baystation12/Baystation12/labels/Map) - Contains changes to .dmm files. Tied to the `maptweak` changelog tag.
 - [Repo](https://github.com/Baystation12/Baystation12/labels/Repo) - Contains changes that affect the repository itself. Tests, documentation, GitHub or git metadata, code editor settings, actions, etc.
 - [Sound](https://github.com/Baystation12/Baystation12/labels/Sound) - Contains changes to sound/music files, how sounds/music are handled, or what sounds/musics are played in a given circumstance with no other associated tweaks. Tied to the `soundadd` and `sounddel` changelog tags.
