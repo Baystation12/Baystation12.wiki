@@ -3,7 +3,9 @@ The automatic changelog system allows you to quickly generate a changelog withou
 
 ## Template
 ```
-:cl: YourName (This autofills from your GitHub name, if not set)
+:cl: YourName
+***
+
 tag: A summary of changes made.
 /:cl:
 ```
