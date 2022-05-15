@@ -4,8 +4,6 @@ The automatic changelog system allows you to quickly generate a changelog withou
 ## Template
 ```
 :cl: YourName
-***
-
 tag: A summary of changes made.
 /:cl:
 ```
