@@ -24,6 +24,7 @@ Documentation regarding tools external to DM and Git.
 * [[BYOND Documentation]]
 * [[Timers]]
 * [[Skills]]
+* [[Standardized Health]]
 
 ### Content creation guides
 * [[Creating exoplanet ruins]]
