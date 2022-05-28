@@ -204,7 +204,7 @@ By default, this does nothing, and exists solely for child override use.
 ### Remove Damage Resistance - `proc/remove_damage_resistance(damage_type)`
 Removes the atom's resistance or weakness to the givevn damage type from `health_resistances`. This effectively sets the resistance multiplier to `1`.
 
-### Restore Health - `proc/restore_health(damage, damage_type, skip_death_state_change)
+### Restore Health - `proc/restore_health(damage, damage_type, skip_death_state_change)`
 This proc restores the atom's health by the given amount. It checks the result of `can_restore_health()` before attempted to modify current health.
 
 This proc calls the `on_revive()` proc as applicable if the new health value causes the atom's death state to change, unless `skip_death_state_change` is set.
@@ -212,19 +212,19 @@ This proc calls the `on_revive()` proc as applicable if the new health value cau
 ### Revive Health - `proc/revive_health()`
 This proc fully heals the atom, including reviving it from death.
 
-### Set Current Health - `proc/set_health(new_health, skip_death_state_change)
+### Set Current Health - `proc/set_health(new_health, skip_death_state_change)`
 This proc force-sets the atom's current health to the new health value. This proc cannot be used to set a health value below `0`, or greater than `health_max`.
 
 This proc calls the `on_death()` or `on_revive()` proc as applicable if the new health value causes the atom's death state to change, unless `skip_death_state_change` is set.
 
-### Set Damage Resistance - `proc/set_damage_resistance(damage_type, resistance_value)
+### Set Damage Resistance - `proc/set_damage_resistance(damage_type, resistance_value)`
 This updates the atom's `health_resistances` to set the new resistance or weakness value for the given damage type. This value is multiplied against incoming damage in `damage_health()`.
 
 Values below `1` are resistance, values above `1` are weakness. A value of `0` is considered a full immunity and will cause `can_damage_health()` checks with the provided damage type to fail.
 
 If the new value is `1`, it calls `remove_damage_resistance()` instead.
 
-### Set Maximum Health - `proc/set_max_health(new_max_health, set_current_health)
+### Set Maximum Health - `proc/set_max_health(new_max_health, set_current_health)`
 This proc sets a new maximum health value for the atom, and handles initializing health if it was not initialized before. If the new value is `0`, this effectively disables health processing for the atom and does not call any death or revival events.
 
 If `set_current_health` is set (TRUE by default), then the atom's current health is set to the new maximum health value, effectivelly fully healing the atom. Otherwise, current health is reduced to `health_max` if it exceeds the new maximum health value.
