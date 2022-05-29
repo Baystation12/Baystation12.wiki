@@ -173,7 +173,7 @@ Overrides may exist that add additional checks and conditions for whether or not
 ### Kill Health - `proc/kill_health()`
 This proc immediately kills the atom by setting its health to `0`.
 
-### Modify Health - `proc/mod_health(health_mod, damage_type, skip_death_state_change)
+### Modify Health - `proc/mod_health(health_mod, damage_type, skip_death_state_change)`
 **YOU SHOULD NOT USE THIS PROC DIRECTLY UNLESS YOU KNOW WHAT YOU ARE DOING. YOU PROBABLY WANT `set_health()`, `damage_health()`, OR `revive_health()` INSTEAD**
 
 This is an internal handler for actual health modification changes. All other procs that touch the value of `health_current` come here. The value of `health_mod` is added to the value of `health_current`, clamped between `0` and `health_max`, and then assigned back to `health_current`.
