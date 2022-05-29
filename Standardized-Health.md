@@ -147,15 +147,15 @@ This proc is the recommended method to retrieve and reference an atom's current 
 
 Overrides must call the parent proc and are recommended to utilize the parent's result instead of the `health_current` var in its calculations.
 
-### Get Damage Percentage - `proc/get_damage_ercentage(use_raw_values)
+### Get Damage Percentage - `proc/get_damage_ercentage(use_raw_values)`
 This proc takes the result of `get_damage_value()` and converts it to a percentage of the atom's maximum health. The result is procided as  awhole number ranging from `0` to `100`, where `100` is equivalent to 100%.
 
 If `use_raw_values` is set, the comparison directly checks the variables instead of using the generally recommended procs.
 
-### Get Damage Resistance - `proc/get_damage_resistance(damage_type)
+### Get Damage Resistance - `proc/get_damage_resistance(damage_type)`
 Retrieves the atom's current resistance value to the given damage type from `health_resistances`. If the atom does not have an explicitly defined resistance or weakness, this returns `1` instead.
 
-### Get Damage Value - `proc/get_damage_value(use_raw_values)
+### Get Damage Value - `proc/get_damage_value(use_raw_values)`
 This proc determines the amount of damage the atom has received by subtracting current health from maximum health. If `use_raw_values` is set, the comparison directly checks the variables instead of using the generally recommended procs.
 
 This proc may return a negative value. If so, this indicates the atom's perceived current health exceeds its perceived maximum health. This should never occur if using raw values, as the value of `health_current` is clamped between `0` and `health_max`.
@@ -165,7 +165,7 @@ This proc is the recommended method to retrieve and reference an atom's maximum 
 
 Overrides must call the parent proc and are recommended to utilize the parent's result instead of the `health_max` var in its calculations.
 
-### Is Health Damaged? - `proc/health_damaged(use_raw_values)
+### Is Health Damaged? - `proc/health_damaged(use_raw_values)`
 This proc determines whether or not the atom has received damage, by checking if current health is less than maximum health. If `use_raw_values` is set, the comparison directly checks the variables instead of using the generally recommended procs.
 
 Overrides may exist that add additional checks and conditions for whether or not an atom is considered damaged.
