@@ -49,6 +49,8 @@ These labels indicate there is one reason or another to not merge the pull reque
 These indicate a general status of a pull request.
 - [Awaiting Author](https://github.com/Baystation12/Baystation12/labels/Awaiting%20Author) - The maintainer is waiting for a response or update from the author before proceeding with a review or merge.
 - [Stale ⚰️](https://github.com/Baystation12/Baystation12/labels/Stale%20%E2%9A%B0%EF%B8%8F) - The PR has not been updated and appears to have been abandoned. Generally, these are closed within 24-30 days of the label being applied if there are no further updates in that time.
+- [Lore Approved](https://github.com/Baystation12/Baystation12/labels/Lore%20Approved) - 
+The relevant lore maintainers have approved the PR. 
 
 ## Merge Reminders
 These labels exist as general reminders that specific actions are required before or after merging the PR.
