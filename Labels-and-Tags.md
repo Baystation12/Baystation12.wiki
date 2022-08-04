@@ -34,10 +34,10 @@ Pull requests are given a series of labels for categorization purposes and notif
 
 ## Categorization Labels
 These labels are used to indicate specific types of files or changes are made in the PR. These exist to alert devs they may need to check specific action outputs (I.e. icondiffs and mapdiffs), or consider additional things when reviewing (I.e., copyright/ownership of sound files or sprites).
-- [Map](https://github.com/Baystation12/Baystation12/labels/Map) - Contains changes to .dmm files.
-- [Repo](https://github.com/Baystation12/Baystation12/labels/Repo) - Contains changes that affect the repository itself. Tests, documentation, GitHub or git metadata, code editor settings, actions, etc.
-- [Sound](https://github.com/Baystation12/Baystation12/labels/Sound) - Contains changes to sound/music files.
-- [Sprites](https://github.com/Baystation12/Baystation12/labels/Sprites) - Contains changes to .dmi files.
+- [Map](https://github.com/Baystation12/Baystation12/labels/Map) - Contains changes to .dmm files. Automatically applied by GitHub Actions if the PR includes changes to a `*.dmm` file.
+- [Repo](https://github.com/Baystation12/Baystation12/labels/Repo) - Contains changes that affect the repository itself. Tests, documentation, GitHub or git metadata, code editor settings, actions, etc. Automatically applied by GitHub Actions if the PR includes changes to a file within any of the repo or editor config files and folders (I.e.,`.github/`, `.vscode/`, `README.md` - See `.github\labeler.yml` for a full list.)
+- [Sound](https://github.com/Baystation12/Baystation12/labels/Sound) - Contains changes to sound/music files. Automatically applied by GitHub Actions if the PR includes changes to a sound file.
+- [Sprites](https://github.com/Baystation12/Baystation12/labels/Sprites) - Contains changes to .dmi files. Automatically applied by GitHub Actions if the PR includes changes to a `*.dmi` file.
 
 ## Do Not Merge Labels
 These labels indicate there is one reason or another to not merge the pull request.
@@ -54,7 +54,7 @@ The relevant lore maintainers have approved the PR.
 
 ## Merge Reminders
 These labels exist as general reminders that specific actions are required before or after merging the PR.
-- [Config Update](https://github.com/Baystation12/Baystation12/labels/Config%20Update) - Contains changes that will require updating the server's configuration files after merge. These PRs may be delayed in merging as only some maintainers have the access required to make the configuration changes.
+- [Config Update](https://github.com/Baystation12/Baystation12/labels/Config%20Update) - Contains changes that will require updating the server's configuration files after merge. These PRs may be delayed in merging as only some maintainers have the access required to make the configuration changes. Automatically applied by GitHub Actions if the PR includes changes to a file in the `config/example/` folder.
 - [Database changes ⚠](https://github.com/Baystation12/Baystation12/labels/Database%20changes%20%E2%9A%A0) - Contains changes that will require updating the server's database after merge. These PRs may be delayed in merging as only some maintainers have the access required to make the database changes.
-- [Test Merge :heavy_check_mark:](https://github.com/Baystation12/Baystation12/labels/Test%20Merge%20%3Aheavy_check_mark%3A) - This PR is intended to be given a trial run on live before being approved or merged. Tied to the `experiment` changelog tag.
+- [Test Merge :heavy_check_mark:](https://github.com/Baystation12/Baystation12/labels/Test%20Merge%20%3Aheavy_check_mark%3A) - This PR is intended to be given a trial run on live before being approved or merged.
 - [Update Wiki after Merge](https://github.com/Baystation12/Baystation12/labels/Update%20Wiki%20after%20Merge) - The wiki should be updated to reflect the changes made in the PR after merge. The author may be requested to have a wiki page ready to copy over before the PR will be approved for larger changes.
