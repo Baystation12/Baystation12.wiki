@@ -11,7 +11,7 @@ This page includes some recommended filters to apply when mapping or debugging a
 - Disable all paths except `/turf`
 - Enable the following subpaths:
 	- `/obj/structure/cable`
-	- `/obj/machinery/power
+	- `/obj/machinery/power`
 
 ![StrongDMM_YNJAmgEn3F](https://user-images.githubusercontent.com/11140088/185983410-d1a2cd7a-62ad-4922-baf2-f74a3d907f49.png)
 
