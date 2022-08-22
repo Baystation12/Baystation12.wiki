@@ -13,7 +13,7 @@ This page includes some recommended filters to apply when mapping or debugging a
 	- `/obj/structure/cable`
 	- `/obj/machinery/power
 
-![StrongDMM_62wCJN7yl1](https://user-images.githubusercontent.com/11140088/185983123-f7ed333d-3bdd-479c-9459-bb19a20d9ffe.png)
+![StrongDMM_YNJAmgEn3F](https://user-images.githubusercontent.com/11140088/185983410-d1a2cd7a-62ad-4922-baf2-f74a3d907f49.png)
 
 
 # Atmospheric Pipes
