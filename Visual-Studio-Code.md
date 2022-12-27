@@ -40,7 +40,3 @@ By default, the DM Language Client above includes a 'Build BYOND' task to compil
 * Invisible keeps it from being listed on the hub.
 
 * Once is an optional switch you can use which stops the server automatically once you log out (but it leaves dreamdaemon running)
-
-### Further Reading
-
-This wiki entry is meant to be brief, there's lots more that you can configure to make your life easier over on the [Setting up VSCode for developing with baystation](https://forums.baystation12.net/threads/setting-up-vscode-for-developing-with-baystation.7635/#post-102372) thread. If you wish, look at the second post.
