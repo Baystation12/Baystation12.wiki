@@ -43,3 +43,12 @@ var/list/health_handler_config = list(
 	"max_health" = 100
 )
 ```
+
+## Same-Line Docblocks
+**NOTE: While this documentation style is technically valid, using the above two methods for code readability is preferred.**
+
+You can also provide single-line comments after the definition of a property by prefixing the comment with `//!`:
+
+```dm
+var/use_health_handler = FALSE //! Whether or not the atom should use the health handler when initialized.
+```
