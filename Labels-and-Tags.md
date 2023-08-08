@@ -9,6 +9,7 @@ Issue labels are assigned based on the issue described by the author and may be 
 - [Could Reproduce](https://github.com/Baystation12/Baystation12/labels/Could%20Reproduce) - Indicates the maintainer was able to reliably reproduce the bug.
 
 ## Issue Type
+- [BYOND 515](https://github.com/Baystation12/Baystation12/labels/BYOND%20515) - Indicates the issue occurs on clients running Byond version 515, or when the server is compiled using Byond 515.
 - [BYOND issue](https://github.com/Baystation12/Baystation12/labels/BYOND%20issue) - Indicates the issue is caused by an internal problem with byond. Generally means the issue is unfixable without a workaround or update to byond itself.
 - [Bug](https://github.com/Baystation12/Baystation12/labels/Bug) - General bug label, meaning undesired, unintended, or unexpected behavior in the code. Pretty much everything will probably have this one.
 - [Oversight](https://github.com/Baystation12/Baystation12/labels/Oversight) - Indicates an oversight instead of a bug. Technically functioning as written (or even intended), but not desirable due to unforeseen effects in other aspects of the game. Examples could include changes to damage and health systems that result in some mobs being extremely tanky.
@@ -42,6 +43,7 @@ These labels are used to indicate specific types of files or changes are made in
 ## Do Not Merge Labels
 These labels indicate there is one reason or another to not merge the pull request.
 - [Awaiting Lore (DNM) ✎](https://github.com/Baystation12/Baystation12/labels/Awaiting%20Lore%20%28DNM%29%20%E2%9C%8E) - The contents of the PR require review and approval from a relevant lore maintainer. This label is removed once a lore maintainer has given their approval.
+- [BYOND 515](https://github.com/Baystation12/Baystation12/labels/BYOND%20515) - The PR relies on features provided in Byond 515, and should not be merged until the server is updated and able to run 515.
 - [Has Dependencies](https://github.com/Baystation12/Baystation12/labels/Has%20Dependencies) - The PR relies on changes from other PRs or updates that have not been merged/applied yet.
 - [Do Not Merge](https://github.com/Baystation12/Baystation12/labels/Do%20Not%20Merge) - General DNM flag for cases not covered by other DNM labels.
 
