@@ -4,19 +4,19 @@ Issues and Pull Requests will be assigned a series of labels by maintainers to h
 Issue labels are assigned based on the issue described by the author and may be updated with more accurate labels once reproduced or verified by a maintainer. Every issue will have a reproduction status, issue type, and a priority label applied to it by a maintainer. Additional labels may be applied based on the issue.
 
 ## Reproduction Status
-- [Needs Reproduction :bug:](https://github.com/Baystation12/Baystation12/labels/Needs%20Reproduction%20%3Abug%3A) - Indicates an issue hasn't been tested or confirmed yet by the maintainer.
-- [Could Not Reproduce :bug:](https://github.com/Baystation12/Baystation12/labels/Could%20Not%20Reproduce%20%3Abug%3A) - Indicates the maintainer could not reproduce the bug using the steps provided.
-- [Could Reproduce :bug:](https://github.com/Baystation12/Baystation12/labels/Could%20Reproduce%20%3Abug%3A) - Indicates the maintainer was able to reliably reproduce the bug.
+- [Needs Reproduction](https://github.com/Baystation12/Baystation12/labels/Needs%20Reproduction) - Indicates an issue hasn't been tested or confirmed yet by the maintainer.
+- [Could Not Reproduce](https://github.com/Baystation12/Baystation12/labels/Could%20Not%20Reproduce) - Indicates the maintainer could not reproduce the bug using the steps provided.
+- [Could Reproduce](https://github.com/Baystation12/Baystation12/labels/Could%20Reproduce) - Indicates the maintainer was able to reliably reproduce the bug.
 
 ## Issue Type
-- [BYOND issue :bug:](https://github.com/Baystation12/Baystation12/labels/BYOND%20issue%20%3Abug%3A) - Indicates the issue is caused by an internal problem with byond. Generally means the issue is unfixable without a workaround or update to byond itself.
-- [Bug :bug:](https://github.com/Baystation12/Baystation12/labels/Bug%20%3Abug%3A) - General bug label, meaning undesired, unintended, or unexpected behavior in the code. Pretty much everything will probably have this one.
-- [Oversight :bug:](https://github.com/Baystation12/Baystation12/labels/Oversight%20%3Abug%3A) - Indicates an oversight instead of a bug. Technically functioning as written (or even intended), but not desirable due to unforeseen effects in other aspects of the game. Examples could include changes to damage and health systems that result in some mobs being extremely tanky.
+- [BYOND issue](https://github.com/Baystation12/Baystation12/labels/BYOND%20issue) - Indicates the issue is caused by an internal problem with byond. Generally means the issue is unfixable without a workaround or update to byond itself.
+- [Bug](https://github.com/Baystation12/Baystation12/labels/Bug) - General bug label, meaning undesired, unintended, or unexpected behavior in the code. Pretty much everything will probably have this one.
+- [Oversight](https://github.com/Baystation12/Baystation12/labels/Oversight) - Indicates an oversight instead of a bug. Technically functioning as written (or even intended), but not desirable due to unforeseen effects in other aspects of the game. Examples could include changes to damage and health systems that result in some mobs being extremely tanky.
 - [Runtime Error](https://github.com/Baystation12/Baystation12/labels/Runtime%20Error) - Assigned by the runtime bot. These are errors that occurred in runtime during a round and are automatically posted.
 
 ## Priorities
 Priorities are a general organizational label to help contributors determine where to focus when helping resolve bugs.
-- [Priority: High ⚠](https://github.com/Baystation12/Baystation12/labels/Priority%3A%20High%20%E2%9A%A0) - Game breaking or potentially game-breaking. Things that crash the server, crash clients, render the game unplayable for people, or otherwise have a massively detrimental effect. May also be used for issues determine needing immediate fixing.
+- [Priority: High](https://github.com/Baystation12/Baystation12/labels/Priority%3A%20High) - Game breaking or potentially game-breaking. Things that crash the server, crash clients, render the game unplayable for people, or otherwise have a massively detrimental effect. May also be used for issues determine needing immediate fixing.
 - [Priority: Medium](https://github.com/Baystation12/Baystation12/labels/Priority%3A%20Medium) - Non-game breaking issues that prevent or hinder certain functionality required for general play. I.e., complete inability to use a specific item or command needed to start the engine or perform medical. Also covers instances of issues that can cause the removal of a player from the round through otherwise avoidable death.
 - [Priority: Low](https://github.com/Baystation12/Baystation12/labels/Priority%3A%20Low) - Non-game breaking issues that prevent or hinder certain functionality not required for general play. I.e., a specific item doesn't work but isn't required for key components to the game or has a functioning counterpart.
 - [Priority: Trivial](https://github.com/Baystation12/Baystation12/labels/Priority%3A%20Trivial) - Any issues that don't fit into the above categories. Typically things that have no impact on the game - Grammatical errors, cosmetic issues, basic QOL issues, etc.
