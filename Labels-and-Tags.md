@@ -10,6 +10,7 @@ Issue labels are assigned based on the issue described by the author and may be 
 
 ## Issue Type
 - [BYOND 515](https://github.com/Baystation12/Baystation12/labels/BYOND%20515) - Indicates the issue occurs on clients running Byond version 515, or when the server is compiled using Byond 515.
+- [BYOND 516](https://github.com/Baystation12/Baystation12/labels/BYOND%20516) - Indicates the issue occurs on clients running Byond version 516, or when the server is compiled using Byond 516.
 - [BYOND issue](https://github.com/Baystation12/Baystation12/labels/BYOND%20issue) - Indicates the issue is caused by an internal problem with byond. Generally means the issue is unfixable without a workaround or update to byond itself.
 - [Bug](https://github.com/Baystation12/Baystation12/labels/Bug) - General bug label, meaning undesired, unintended, or unexpected behavior in the code. Pretty much everything will probably have this one.
 - [Oversight](https://github.com/Baystation12/Baystation12/labels/Oversight) - Indicates an oversight instead of a bug. Technically functioning as written (or even intended), but not desirable due to unforeseen effects in other aspects of the game. Examples could include changes to damage and health systems that result in some mobs being extremely tanky.
