@@ -39,5 +39,4 @@ Standards and guidelines regarding commenting, contributor conduct and coding st
 * [Code of Conduct](../tree/dev/docs/CODE_OF_CONDUCT.md)
 * [[Developer Policies]]
 * [[Changelog rules and guidelines]]
-* [[Contributor]] Discord role
 * [Licensing](../tree/dev/.github/CONTRIBUTING.md)
